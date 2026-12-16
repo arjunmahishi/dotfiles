@@ -131,7 +131,6 @@ if [ -f '/Users/arjunmahishi/gcloud/google-cloud-sdk/path.zsh.inc' ]; then . '/U
 if [ -f '/Users/arjunmahishi/gcloud/google-cloud-sdk/completion.zsh.inc' ]; then . '/Users/arjunmahishi/gcloud/google-cloud-sdk/completion.zsh.inc'; fi
 
 source ~/.zsh_aliases
-source ~/.clarisights_aliases
 
 export WORKON_HOME=~/.venvs
 export PIP_VIRTUALENV_BASE=~/.venvs

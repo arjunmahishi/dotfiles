@@ -1,15 +1,19 @@
 # general aliases
-alias ls='ls --color=auto'
+if [[ "$OSTYPE" == darwin* ]]; then
+  alias ls='ls -G'
+  alias lm='ls -lh'
+else
+  alias ls='ls --color=auto'
+  alias lm='ls -l --block-size=M'
+fi
 alias vim="nvim"
 alias zrc="vim ~/.zshrc"
-alias lm="ls -l --block-size=M"
 alias notes="vim ~/notes/\`ls ~/notes|fzf\`"
 alias cpwd='pwd | pbcopy'
 alias python="python3"
 alias pip="pip3"
 alias psgrep="ps aux | grep -v grep | grep"
 alias z="zoxide"
-alias pi="OPENROUTER_API_KEY=$(cat ~/tokens/openrouter) pi"
 alias planpi='pi --tools read,grep,find,ls'
 alias oc="OPENCODE_ENABLE_EXA=1 opencode --port"
 
