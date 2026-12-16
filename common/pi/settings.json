@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.6.0",
+  "lastChangelogVersion": "1.10.0",
   "defaultProvider": "agenthub-anthropic",
   "defaultModel": "claude-opus-5-5",
   "selfUpdateCommand": [
@@ -27,5 +27,8 @@
   "defaultTools": [
     "+codemode"
   ],
-  "deviceId": "b2a90337-c558-42ae-93f4-c53f169097c4"
+  "deviceId": "b2a90337-c558-42ae-93f4-c53f169097c4",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@narumitw/pi-btw\",\"scope\":\"user\"}": "0.67.0"
+  }
 }

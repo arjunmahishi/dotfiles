@@ -70,6 +70,17 @@
           }
         ]
       }
+    ],
+    "SubagentStart": [
+      {
+        "matcher": "tldraw-offline",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node '/Users/armahishi/skills/tldraw-offline/inject-server-context.mjs' SubagentStart"
+          }
+        ]
+      }
     ]
   },
   "enabledPlugins": {
